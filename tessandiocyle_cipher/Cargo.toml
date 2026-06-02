@@ -1,0 +1,12 @@
+[package]
+name = "tessandiocyle_cipher"
+version = "0.1.0"
+edition = "2021"
+description = "TessanDioCyle Cipher - A novel 256-bit block cipher with dual-branch cyclic processing"
+license = "MIT OR Apache-2.0"
+keywords = ["cryptography", "block-cipher", "encryption", "security", "no-std"]
+categories = ["cryptography", "no-std"]
+
+[features]
+default = ["std"]
+std = []
